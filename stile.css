@@ -1,0 +1,350 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #003049;
+    background-color: skyblue;
+}
+
+header {
+    display: flex;
+    align-items: center;     /* centra verticalmente tutti gli elementi */
+    justify-content: space-between; /* logo a sinistra, PC a destra */
+    height: 250px;
+    background-color: #003049;
+    padding: 0 50px;        /* margini laterali */
+}
+
+.logo img {
+    height: 200px;
+    width: auto;
+}
+
+.pc img {
+    height: 200px;
+    width: auto;
+}
+
+.ecg-container {
+    flex: 1;                /* occupa tutto lo spazio tra logo e PC */
+    height: 200px;
+    transform: translateY(-50px); /* sposta ECG verso l’alto */
+    margin: 0 20px;          /* piccolo margine tra logo/PC */
+}
+
+.ecg-line {
+    fill: none;
+    stroke: skyblue;
+    stroke-width: 4;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    animation: scorrimento 2s linear infinite;
+}
+
+/* animazione: scorre da sinistra a destra */
+@keyframes scorrimento {
+    0% { transform: translateX(-50px); }
+    100% { transform: translateX(0); }
+}
+
+.nav {
+    position: relative;
+    display: flex;
+    justify-content: flex-end; /* menu in alto a destra */
+    padding: 10px 50px;
+}
+
+.menu-toggle {
+    font-size: 70px; /* icona grande */
+    cursor: pointer;
+    display: block;
+}
+
+.nav-list {
+    list-style: none;
+    display: none;  /* menu nascosto */
+    flex-direction: column;
+    position: absolute;
+    top: 80px;      /* sotto icona */
+    right: 50px;
+    background-color: #003049;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.nav-list li {
+    margin: 10px 0;
+}
+
+.nav-list li a {
+    color: lightblue;
+    text-decoration: none;
+    font-size: 40px;
+    padding: 20px 50px;
+    display: block;
+}
+
+.attiva{
+    color:blueviolet !important;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column; 
+    min-height: 100vh; 
+}
+
+.tech-icons {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr); /* 2 righe da 6 */
+    gap: 80px; /* spazio tra le icone */
+    margin-bottom: 80px; /* spazio prima del titolo */
+    margin: 0 auto 80px auto; /* centra il blocco */
+    max-width: 1000px;
+}
+
+.tech-icons img {
+    height: 60px;
+    width: auto;
+    animation: float 3s ease-in-out infinite; /* animazione di galleggiamento */
+}
+
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-30px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.tech-icons img:nth-child(2) {
+    animation-duration: 4.5s;
+}
+
+.tech-icons img:nth-child(3) {
+    animation-duration: 5s;
+}
+
+.tech-icons img:nth-child(4) {
+    animation-duration: 4.2s;
+}
+
+.tech-icons img:nth-child(5) {
+    animation-duration: 5.3s;
+}
+
+.tech-icons img:nth-child(6) {
+    animation-duration: 4.7s;
+}
+
+
+
+main {
+    flex:1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 0 40px;
+}
+
+.title-body-index {
+    font-size: 100px;
+    font-weight: bold;
+    color: #003049;
+    text-align: center;
+}
+
+.subtitle-body-index {
+    font-size: 70px;
+    font-weight: 600;
+    color: #003049;
+    text-align: center;
+}
+
+.par-body-index {
+    font-size: 30px;
+    line-height: 1.5;
+    color: #003049;
+    max-width: 1200px;
+    padding: 0 40px;    
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+footer {
+    background-color: #003049;
+    color: lightblue;
+    text-align: center;
+    padding: 40px 0;
+    margin-bottom: 0px;
+}
+
+footer a {
+    color: lightblue;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+/**CSS per portfolio**/
+/* PORTFOLIO */
+.portfolio {
+    
+    width: 100%;
+}
+
+.progetti-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.progetto {
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.progetto h2 {
+    font-size: 22px;
+    color: #003049;
+    border-bottom: 2px solid blueviolet;
+    padding-bottom: 10px;
+}
+
+.progetto img {
+    width: 100%;
+    height: 400px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.progetto p {
+    font-size: 15px;
+    color: #003049;
+    line-height: 1.5;
+}
+
+.progetto video {
+    width: 100%;
+    border-radius: 10px;
+    max-height: 150px;
+}
+
+.progetto a {
+    background-color: blueviolet;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 15px;
+    margin-top: auto;
+}
+
+.progetto a:hover {
+    background-color: #003049;
+}
+
+/**CSS per il FORM in Contatti**/
+.titolo{
+    text-align: center;
+    margin-bottom: 60px;
+    font-size: 50px;
+}
+
+.contatti form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+
+.contatti label {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    color: blueviolet;
+}
+
+.obbligatorio{
+    color: red;
+}
+
+.contatti input{
+    padding: 7px;
+    width: 400px;
+    border-radius: 10px;
+    font-size: 25px;
+}
+
+.contatti textarea{
+    width: 600px;
+    height: 300px;
+    padding: 12px;
+    text-align: left;
+    resize: vertical;   /* si può allungare solo in verticale */
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.contatti button{
+    background-color: blueviolet;
+    padding: 20px;
+    width: 150px;
+}
+
+
+.btn_text{
+    color:#003049;
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.successo{
+     color: green;
+    background-color: #e6ffe6;
+    border: 2px solid green;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    font-size: 25px;
+    margin: 20px auto;
+    max-width: 600px;
+}
