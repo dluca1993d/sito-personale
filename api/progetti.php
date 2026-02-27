@@ -14,10 +14,7 @@ $metodo = $_SERVER['REQUEST_METHOD'];
 
 //------GET------- LEGGE: si apre un app per vedere i progetti -> GET va nel database, prende tutti i progetti e li restituisce in JSON.
 if ($metodo == 'GET') {
-    // Viene eseguita la query per leggere tutti i progetti dal database
     $stmt = $pdo->query("SELECT * FROM progetti");
-    // Vengono presi tutti i risultati e messi in un array PHP
-    // PDO::FETCH_ASSOC restituisce solo chiave=>valore senza duplicati numerici
     $progetti = $stmt->fetchAll(PDO::FETCH_ASSOC);
     // L'array PHP viene convertito in formato JSON e restituito al client
     echo json_encode($progetti);

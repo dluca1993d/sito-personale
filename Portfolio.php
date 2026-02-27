@@ -5,11 +5,8 @@ include 'includes/header.php';
 include 'config.php';
 
 // LEGGE TUTTI I PROGETTI DEL DB
-
-// query() si usa per SELECT semplici senza parametri provenienti dall'utente
 $stmt = $pdo->query("SELECT * FROM progetti");
 // fetchAll() prende tutti i risultati e li mette in un array PHP
-// $progetti sarà un array dove ogni elemento è un progetto con tutti i suoi campi
 $progetti = $stmt->fetchAll();
 
 

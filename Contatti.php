@@ -4,8 +4,6 @@ $title = "Contatti";
 include 'includes/header.php';
 
 // MESSAGGIO INVIATO CON SUCCESSO
-// isset() controlla che il parametro esista nell'URL prima di leggerlo
-// $_GET legge i parametri dall'URL in questo caso successo=1
 if (isset($_GET["successo"]) && $_GET["successo"] == 1) {
     echo "<p class='successo'>Messaggio inviato con successo!</p>";;
 }
@@ -16,11 +14,6 @@ if (isset($_GET["successo"]) && $_GET["successo"] == 1) {
 <main>
     <form action="salva_contatto.php" method="post"> <!--post e non get per nascondere dati sulla barra URL-->
 
-        <!--1-<label>: il testo descrittivo che l'utente vede
-            2-<input>: la casella dove l'utente scrive
-            3-for e id devono essere collegati dallo stesso valore
-            4- required: nel form si deve obbligatoriamente digitare
-            5-il valore di name va introdotto nel code SQL per creare la tabella del DB-->
         <!--Nome-->
         <label for="nome">Nome<span class="obbligatorio">*</label>
         <input type="text" id="nome" name="nome" required>

@@ -348,3 +348,117 @@ footer a:hover {
     margin: 20px auto;
     max-width: 600px;
 }
+
+/* ===== TABLET (max 1024px) ===== */
+@media (max-width: 1024px) {
+
+    .title-body-index {
+        font-size: 60px;
+    }
+
+    .subtitle-body-index {
+        font-size: 45px;
+    }
+
+    .par-body-index {
+        font-size: 22px;
+    }
+
+    .progetti-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tech-icons {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* ===== MOBILE (max 768px) ===== */
+@media (max-width: 768px) {
+
+    header {
+        height: 150px;
+        padding: 0 20px;
+    }
+
+    .logo img {
+        height: 120px;
+    }
+
+    .pc img {
+        height: 120px;
+    }
+
+    .title-body-index {
+        font-size: 40px;
+    }
+
+    .subtitle-body-index {
+        font-size: 30px;
+    }
+
+    .par-body-index {
+        font-size: 18px;
+        padding: 0 20px 30px 20px;
+    }
+
+    .progetti-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tech-icons {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+    }
+
+    .contatti form {
+        width: 90%;
+    }
+
+    .contatti input {
+        width: 100%;
+    }
+
+    .contatti textarea {
+        width: 100%;
+    }
+}
+
+/* ===== MOBILE PICCOLO (max 480px) ===== */
+@media (max-width: 480px) {
+
+    header {
+        height: 120px;
+        padding: 0 10px;
+    }
+
+    .logo img {
+        height: 90px;
+    }
+
+    .pc img {
+        height: 90px;
+    }
+
+    .title-body-index {
+        font-size: 28px;
+    }
+
+    .subtitle-body-index {
+        font-size: 22px;
+    }
+
+    .par-body-index {
+        font-size: 15px;
+    }
+
+    .tech-icons {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .nav-list li a {
+        font-size: 25px;
+        padding: 10px 20px;
+    }
+}
